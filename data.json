@@ -3,8 +3,8 @@
     {
       "city": "호치민",
       "region": "남부",
-      "current": "26",
-      "low": "24",
+      "current": "28",
+      "low": "25",
       "high": "35",
       "desc": "흐림"
     },
@@ -13,15 +13,15 @@
       "region": "북부",
       "current": "16",
       "low": "15",
-      "high": "18",
-      "desc": "이슬비"
+      "high": "21",
+      "desc": "흐림"
     },
     {
       "city": "다낭",
       "region": "중부",
       "current": "24",
-      "low": "22",
-      "high": "26",
+      "low": "23",
+      "high": "27",
       "desc": "흐림"
     },
     {
@@ -30,21 +30,21 @@
       "current": "26",
       "low": "24",
       "high": "29",
-      "desc": "구름 많음"
+      "desc": "흐림"
     },
     {
       "city": "달랏",
       "region": "고원",
       "current": "19",
-      "low": "15",
-      "high": "23",
-      "desc": "흐림"
+      "low": "14",
+      "high": "24",
+      "desc": "맑음"
     }
   ],
   "exchange": {
-    "krw1000_to_vnd": "19,504",
-    "krw10000_to_vnd": "195,043",
-    "vnd1m_to_krw": "51,271"
+    "krw1000_to_vnd": "19,499",
+    "krw10000_to_vnd": "194,992",
+    "vnd1m_to_krw": "51,284"
   },
-  "lastUpdated": "2026-12-23"
+  "lastUpdated": "2026-12-24"
 }
